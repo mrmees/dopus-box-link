@@ -1,0 +1,11 @@
+# Credentials & local cache (normally stored under %LOCALAPPDATA%\DOpusBoxLink)
+auth.json
+folder-cache.json
+*.local.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
